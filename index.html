@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lastpick Atlas · Fearless draft planner</title>
+  <meta name="description" content="Rehearse a five-game draft with a local practice pool. Compare the lineups that survive each choice.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="routes.js"></script>
+  <script defer src="data/sample.js"></script>
+  <script defer src="data/late.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <a class="brand" href="#draft" data-act="draft"><img src="mark.svg" width="34" height="34" alt=""> Lastpick <span>Atlas</span></a>
+    <nav aria-label="Workspace">
+      <button data-act="draft">Draft room</button>
+      <button data-act="history">Series review</button>
+      <button data-act="guide">Guide</button>
+    </nav>
+    <div class="tools">
+      <button class="btn" data-act="load"><span data-icon="folder"></span>Open<span data-icon="down"></span></button>
+      <button class="btn dark" data-act="export"><span data-icon="out"></span>Export</button>
+    </div>
+  </div></header>
+  <noscript>This board needs JavaScript. The command-line version works with Node.js.</noscript>
+  <main id="app" class="wrap"></main>
+  <footer class="wrap">
+    <div><strong>Lastpick Atlas</strong> · Pre-match rehearsal · No client connection · <button data-act="guide">Data & methodology</button></div>
+    <p id="source"></p>
+    <p>Lastpick Atlas isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </footer>
+  <input hidden type="file" id="file" accept=".json,application/json">
+  <dialog aria-labelledby="dialog-title" id="dialog"></dialog>
+  <div role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>

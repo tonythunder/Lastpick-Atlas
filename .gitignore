@@ -1,0 +1,24 @@
+# Only the reviewed, portable project inspection profile is shared.
+.idea/*
+!.idea/inspectionProfiles/
+.idea/inspectionProfiles/*
+!.idea/inspectionProfiles/Atlas.xml
+.junie/
+.air/
+.env
+.env.*
+*.log
+*.iml
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*.mp4
+*.webm
+*.zip
+recording*/
+ui-test-*/
+prepare-test-*/
+private/
+.DS_Store
+Thumbs.db

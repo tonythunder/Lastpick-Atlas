@@ -1,0 +1,72 @@
+Lastpick Atlas | PyCharm CE | 2026-12-29
+Selected output, project paths replaced. Source review scope: tools/*.py.
+
+--- first ---
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Inspecting with the 'Atlas' profile
+Analyzing code in …\tools\prepare.py
+Done.
+PyUnresolvedReferencesInspection.xml  1 findings
+  file://$PROJECT_DIR$/tools/prepare.py:7  Unused import statement <code>import sys</code>
+
+--- format ---
+PyCharm 2024.3.5, build PC-243.26053.29 Formatter
+Formatting $PROJECT_DIR$/tools/prepare.py...OK
+1 file(s) scanned.
+1 file(s) formatted.
+
+--- after ---
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Inspecting with the 'Atlas' profile
+Analyzing code in …\tools\prepare.py
+Done.
+
+--- final ---
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Inspecting with the 'Atlas' profile
+Analyzing code in …\tools\record_demo.py
+Analyzing code in …\tools\prepare.py
+Done.
+PyUnresolvedReferencesInspection.xml  2 findings
+  file://$PROJECT_DIR$/tools/record_demo.py:13  Unresolved reference 'playwright'
+  file://$PROJECT_DIR$/tools/record_demo.py:13  Unresolved reference 'sync_playwright'
+SpellCheckingInspection.xml  10 findings
+  file://$PROJECT_DIR$/tools/record_demo.py:3  Typo: In word 'Fmpeg'
+  file://$PROJECT_DIR$/tools/record_demo.py:4  Typo: In word 'libass'
+  file://$PROJECT_DIR$/tools/record_demo.py:24  Typo: In word 'Fontsize'
+
+--- sdk ---
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Inspecting with the 'Atlas' profile
+Analyzing code in …\tools\record_demo.py
+Analyzing code in …\tools\prepare.py
+Done.
+PyPep8Inspection.xml  1 findings
+  file://$PROJECT_DIR$/tools/record_demo.py:24  PEP 8: E501 line too long (237 > 120 characters)
+SpellCheckingInspection.xml  10 findings
+  file://$PROJECT_DIR$/tools/record_demo.py:3  Typo: In word 'Fmpeg'
+  file://$PROJECT_DIR$/tools/record_demo.py:4  Typo: In word 'libass'
+  file://$PROJECT_DIR$/tools/record_demo.py:24  Typo: In word 'Fontsize'
+SDK metadata mismatch reported at shutdown. Isolated SDK metadata aligned before release check.
+
+--- release ---
+Starting up PyCharm 2024.3.5 (build PC-243.26053.29)…done.
+Inspecting with the 'Atlas' profile
+Analyzing code in …\tools\record_demo.py
+Analyzing code in …\tools\prepare.py
+Done.
+SpellCheckingInspection.xml  10 findings
+  file://$PROJECT_DIR$/tools/record_demo.py:3  Typo: In word 'Fmpeg'
+  file://$PROJECT_DIR$/tools/record_demo.py:4  Typo: In word 'libass'
+  file://$PROJECT_DIR$/tools/record_demo.py:24  Typo: In word 'Fontsize'
+Exit 0. Background SDK shutdown-delay warning. Spelling suggestions retained for technical terms.
+
+--- PyCharm bundled unittest runner / prepare ---
+Ran 8 tests in 5.787s
+OK
+Launching unittests with arguments python -m unittest tests/prepare_test.py in $PROJECT_DIR$
+
+--- PyCharm bundled unittest runner / browser ---
+Ran 7 tests in 11.039s
+OK
+Launching unittests with arguments python -m unittest tests/browser_test.py in $PROJECT_DIR$
